@@ -1,0 +1,53 @@
+{
+  "name": "iobroker.solix4",
+  "version": "5.5.0",
+  "description": "Professional Anker SOLIX ioBroker adapter with MQTT live values, Cloud fallback, multi-site support, diagnostics and premium dashboard widgets",
+  "main": "main.js",
+  "author": {
+    "name": "Michael Horn"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@iobroker/adapter-core": "^3.2.3"
+  },
+  "scripts": {
+    "check": "node --check main.js && node test/selftest.js && python3 -c \"import ast,pathlib; ast.parse(pathlib.Path('python/bridge.py').read_text(encoding='utf-8'))\"",
+    "test": "npm run check",
+    "pack:check": "npm pack --dry-run",
+    "prepublishOnly": "npm test && npm run pack:check"
+  },
+  "keywords": [
+    "iobroker",
+    "anker",
+    "solix",
+    "solarbank",
+    "mqtt",
+    "energy"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/michihorn64/Solix4.git"
+  },
+  "bugs": {
+    "url": "https://github.com/michihorn64/Solix4/issues"
+  },
+  "homepage": "https://github.com/michihorn64/Solix4#readme",
+  "files": [
+    "admin/",
+    "lib/",
+    "python/",
+    "test/",
+    "main.js",
+    "io-package.json",
+    "setup-python.sh",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

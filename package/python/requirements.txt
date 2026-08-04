@@ -1,0 +1,5 @@
+aiohttp>=3.10,<4
+aiofiles>=24,<26
+paho-mqtt>=2,<3
+cryptography>=43,<51
+anker-solix-api==3.7.0
