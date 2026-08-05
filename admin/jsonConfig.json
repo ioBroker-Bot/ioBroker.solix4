@@ -1,0 +1,103 @@
+{
+  "type": "panel",
+  "items": {
+    "username": {
+      "type": "text",
+      "label": "Anker E-Mail",
+      "sm": 6,
+      "validate": "!!data.username"
+    },
+    "password": {
+      "type": "password",
+      "label": "Anker Passwort",
+      "sm": 6,
+      "validate": "!!data.password"
+    },
+    "country": {
+      "type": "text",
+      "label": "Ländercode",
+      "help": "Zweistellig, z. B. DE",
+      "sm": 3,
+      "default": "DE"
+    },
+    "siteId": {
+      "type": "text",
+      "label": "Site-ID",
+      "help": "Leer lassen für automatische Auswahl der ersten Site",
+      "sm": 9
+    },
+    "pollInterval": {
+      "type": "number",
+      "label": "Abrufintervall (Sekunden)",
+      "min": 60,
+      "max": 3600,
+      "sm": 4,
+      "default": 600
+    },
+    "detailsInterval": {
+      "type": "number",
+      "label": "Detailabruf (Sekunden)",
+      "min": 3600,
+      "max": 86400,
+      "sm": 4,
+      "default": 3600
+    },
+    "timeout": {
+      "type": "number",
+      "label": "Cloud-Abfrage-Timeout (Sekunden)",
+      "min": 30,
+      "max": 600,
+      "sm": 4,
+      "default": 180
+    },
+    "autoSetup": {
+      "type": "checkbox",
+      "label": "Python beim ersten Start automatisch einrichten",
+      "sm": 12,
+      "default": true
+    },
+    "enableMqtt": {
+      "type": "checkbox",
+      "label": "Anker MQTT für Echtzeitwerte verwenden",
+      "help": "Empfohlen für SOLIX 4. MQTT liefert die aktuellen Leistungswerte; die Cloud bleibt Fallback.",
+      "sm": 8,
+      "default": true
+    },
+    "mqttDuration": {
+      "type": "number",
+      "label": "MQTT-Abfragezeit (Sekunden)",
+      "min": 10,
+      "max": 60,
+      "sm": 4,
+      "default": 20
+    },
+    "debugRaw": {
+      "type": "checkbox",
+      "label": "Anonymisierte Rohdaten speichern",
+      "sm": 12,
+      "default": false,
+      "help": "Nur zur Diagnose aktivieren. Seriennummern und Zugangsdaten werden anonymisiert."
+    },
+    "energyFallback": {
+      "type": "checkbox",
+      "label": "Limitierten Energie-Endpunkt als Fallback verwenden",
+      "help": "Standardmäßig ausgeschaltet. Höchstens alle 6 Stunden.",
+      "sm": 8,
+      "default": false
+    },
+    "energyFallbackInterval": {
+      "type": "number",
+      "label": "Energie-Fallback (Sekunden)",
+      "min": 21600,
+      "max": 86400,
+      "sm": 4,
+      "default": 21600,
+      "validate": "!data.energyFallback || (Number(data.energyFallbackInterval || 21600) >= 21600 && Number(data.energyFallbackInterval || 21600) <= 86400)"
+    },
+    "_help": {
+      "type": "staticText",
+      "text": "Der Adapter richtet seine persistente Python-Umgebung automatisch unter iobroker-data/solix4.<Instanz>/venv ein. Erforderlich sind Python 3.11+ und python3-venv. Tagesenergien werden lokal aus MQTT-Leistungswerten integriert und updatefest gespeichert.",
+      "newLine": true
+    }
+  }
+}

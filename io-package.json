@@ -1,0 +1,246 @@
+{
+  "common": {
+    "name": "solix4",
+    "version": "6.0.2",
+    "titleLang": {
+      "en": "Anker SOLIX Professional",
+      "de": "Anker SOLIX Professional"
+    },
+    "desc": {
+      "en": "Professional Anker SOLIX monitoring with MQTT live values, Cloud fallback, multi-site support, diagnostics and large-format dashboard widgets.",
+      "de": "Professionelles Anker-SOLIX-Monitoring mit MQTT-Livewerten, Cloud-Fallback, Multi-Site-Unterstützung, Diagnose und großformatigen Dashboard-Widgets."
+    },
+    "authors": [
+      "Michael Horn <michaelhorn64@gmail.com>"
+    ],
+    "license": "MIT",
+    "platform": "Javascript/Node.js",
+    "mode": "daemon",
+    "enabled": true,
+    "compact": true,
+    "connectionType": "cloud",
+    "dataSource": "poll",
+    "materialize": true,
+    "adminUI": {
+      "config": "json"
+    },
+    "loglevel": "info",
+    "messagebox": false,
+    "restartAdapters": [],
+    "encryptedNative": [
+      "password"
+    ],
+    "protectedNative": [
+      "password"
+    ],
+    "news": {
+      "6.0.2": {
+        "en": "Adds a complete project README, screenshots, installation guide, security notes and maintained changelog.",
+        "de": "Ergänzt eine vollständige Projekt-README, Screenshots, Installationsanleitung, Sicherheitshinweise und einen gepflegten Changelog."
+      },
+      "6.0.1": {
+        "en": "Hardens the experimental output-power control with automatic locking and persistent error results.",
+        "de": "Sichert die experimentelle Ausgangsleistungssteuerung durch automatische Sperre und dauerhaft gespeicherte Fehlerergebnisse ab."
+      },
+      "6.0.0": {
+        "en": "Adds safe write control for the maximum AC output power on Solarbank 4 / generation 3+ devices.",
+        "de": "Ergänzt eine abgesicherte Schreibsteuerung für die maximale AC-Ausgangsleistung der Solarbank 4 bzw. Generation 3+."
+      },
+      "5.5.0": {
+        "en": "Adds a compact user-facing Gen4 system widget while keeping all raw API fields available.",
+        "de": "Ergänzt ein kompaktes Gen4-Systemwidget für Anwender und behält alle Rohfelder weiterhin bei."
+      },
+      "5.4.0": {
+        "en": "Adds automatic Gen4 API field discovery and a raw configuration information widget.",
+        "de": "Ergänzt automatische Gen4-API-Felderkennung und ein Informations-Widget für tatsächliche Rohkonfigurationen."
+      },
+      "5.3.1": {
+        "en": "Fixes unavailable autarky and self-consumption values being displayed as 0.0%.",
+        "de": "Korrigiert die Anzeige nicht verfügbarer Autarkie- und Eigenverbrauchswerte als 0,0 %."
+      },
+      "5.3.0": {
+        "en": "Adds an official daily-energy widget using only values supplied by Anker, plus autarky and self-consumption metrics.",
+        "de": "Ergänzt ein Tagesenergie-Widget ausschließlich mit von Anker gelieferten Werten sowie Autarkie und Eigenverbrauch."
+      },
+      "5.2.0": {
+        "en": "Adds canonical automatic device classification, device inventory and warnings for unknown device types.",
+        "de": "Ergänzt automatische Gerätekategorisierung, eine Geräteübersicht und Warnungen für unbekannte Gerätetypen."
+      },
+      "5.1.0": {
+        "en": "Adds structured per-site diagnostics, warnings, recommendations and a new diagnosis widget.",
+        "de": "Ergänzt strukturierte Diagnosewerte, Warnungen, Empfehlungen und ein neues Diagnose-Widget je Site."
+      },
+      "5.0.0": {
+        "en": "Rebuilds the battery card with a contained two-column layout so the charge bar can never overflow.",
+        "de": "Baut den Akku-Bereich als gekapseltes Zweispalten-Layout neu auf, sodass der Ladebalken nicht mehr herausragen kann."
+      },
+      "4.0.8": {
+        "en": "Finalizes the battery card proportions and spacing.",
+        "de": "Finalisiert Proportionen und Abstände des Akku-Bereichs."
+      },
+      "4.0.7": {
+        "en": "Replaces the battery emoji with a custom segmented vertical battery matching the approved dashboard design.",
+        "de": "Ersetzt das Akku-Emoji durch ein eigenes vertikales Segment-Akkusymbol passend zum freigegebenen Dashboard."
+      },
+      "4.0.6": {
+        "en": "Rebuilds both dashboard widgets with fixed geometry and deliberate label line breaks.",
+        "de": "Baut beide Dashboard-Widgets mit fester Geometrie und gezielten Beschriftungsumbrüchen vollständig neu auf."
+      },
+      "4.0.5": {
+        "en": "Implements the final approved dashboard layout with compact battery flow and improved German labels.",
+        "de": "Setzt das final freigegebene Dashboard mit kompaktem Akku-Fluss und verbesserten deutschen Beschriftungen um."
+      },
+      "4.0.4": {
+        "en": "Refines the approved dashboard layout, removes duplicate battery-flow power and fixes long settings labels.",
+        "de": "Verfeinert das freigegebene Dashboard, entfernt die doppelte Akku-Leistung am Pfeil und korrigiert lange Einstellungsbeschriftungen."
+      },
+      "4.0.3": {
+        "en": "Removes duplicate battery power from the flow arrow and compacts the approved dashboard layout.",
+        "de": "Entfernt die doppelte Akkuleistung am Flusspfeil und verdichtet das freigegebene Dashboard-Layout."
+      },
+      "4.0.2": {
+        "en": "Fixes dashboard responsiveness and prevents overlapping or clipped cards in VIS.",
+        "de": "Korrigiert die responsive Dashboard-Darstellung und verhindert überlappende oder abgeschnittene Kacheln in VIS."
+      },
+      "4.0.1": {
+        "en": "Fixes the premium dashboard implementation and forces the approved wide layout.",
+        "de": "Korrigiert die Premium-Dashboard-Umsetzung und erzwingt das freigegebene breite Layout."
+      },
+      "3.2.0": {
+        "en": "Separates the app output-power limit from internal system presets and adds power-field diagnostics.",
+        "de": "Trennt die Ausgangsleistung der App von internen Systemvorgaben und ergänzt eine Diagnose aller Leistungsfelder."
+      },
+      "3.1.0": {
+        "en": "Simplifies and enlarges the settings dashboard with user-facing Power, Battery and Grid sections.",
+        "de": "Vereinfacht und vergrößert das Einstellungs-Dashboard mit den verständlichen Bereichen Leistung, Akku und Netz."
+      },
+      "3.0.0": {
+        "en": "Introduces a large-format dashboard redesign with readable energy-flow and settings tiles.",
+        "de": "Führt ein großformatiges Dashboard-Redesign mit gut lesbarem Energiefluss und Einstellungs-Kacheln ein."
+      },
+      "2.8.2": {
+        "en": "Restores the compact house-centered energy-flow layout with a closely connected battery node.",
+        "de": "Stellt den kompakten, hauszentrierten Energiefluss mit direkt angebundenem Akku wieder her."
+      },
+      "2.8.1": {
+        "en": "Compacts the energy-flow widget into one row and removes unused vertical space.",
+        "de": "Ordnet den Energiefluss kompakt in einer Zeile an und entfernt ungenutzten vertikalen Platz."
+      },
+      "2.8.0": {
+        "en": "Adds a complete energy-flow widget with battery node, dynamic arrows and per-site health warnings.",
+        "de": "Ergänzt einen vollständigen Energiefluss mit Akku-Knoten, dynamischen Pfeilen und Gesundheitswarnungen je Site."
+      },
+      "2.7.1": {
+        "en": "Adds a dedicated read-only settings widget per site.",
+        "de": "Ergänzt je Site ein separates, nur lesbares Einstellungs-Widget."
+      },
+      "2.7.0": {
+        "en": "Adds read-only per-site settings such as output limits, SOC limits, AC input limit and charge/export modes.",
+        "de": "Ergänzt ausgelesene Einstellwerte je Site, darunter Ausgangsgrenzen, SOC-Grenzen, AC-Eingangsgrenze sowie Lade- und Einspeisemodi."
+      },
+      "2.6.4": {
+        "en": "Removes duplicate widget values, adds the battery to the flow layout and fixes dynamic grid-flow direction.",
+        "de": "Entfernt doppelte Widget-Werte, bindet den Akku kompakt ein und korrigiert die dynamische Netzflussrichtung."
+      },
+      "2.6.3": {
+        "en": "Fixes Solarbank 4 home power to represent total household demand instead of only Solarbank AC output.",
+        "de": "Korrigiert die Solarbank-4-Hausleistung: angezeigt wird nun der gesamte Hausbedarf statt nur der Solarbank-AC-Ausgang."
+      },
+      "2.6.2": {
+        "en": "Detects Solarbank 4 from its MQTT field schema and fixes PV and battery live-value mapping.",
+        "de": "Erkennt die Solarbank 4 anhand ihres MQTT-Feldschemas und korrigiert die PV- und Batterie-Livewerte."
+      },
+      "2.6.1": {
+        "en": "Fixes Solarbank 4 MQTT mapping for battery charge, home output and grid values while retaining Solarbank 2 compatibility.",
+        "de": "Korrigiert die MQTT-Zuordnung der Solarbank 4 für Batterieladung, Hausleistung und Netzwerte bei weiterhin kompatibler Solarbank 2."
+      },
+      "2.6.0": {
+        "en": "Redesigns the per-site widget with battery gauge, power-flow visualization, icons, stronger status colors and responsive layout.",
+        "de": "Überarbeitet das Anlagen-Widget mit Batterieanzeige, Energiefluss, Icons, deutlicher Farbcodierung und responsivem Layout."
+      },
+      "2.5.0": {
+        "en": "Adds a dedicated per-site HTML plant widget with power flows, battery, temperatures, device status and firmware.",
+        "de": "Ergänzt je Site ein eigenes HTML-Anlagen-Widget mit Leistungsflüssen, Akku, Temperaturen, Gerätestatus und Firmware."
+      },
+      "2.4.1": {
+        "en": "Removes misleading cross-site energy totals and keeps the overview focused on account status and per-site values.",
+        "de": "Entfernt irreführende standortübergreifende Energiewerte und beschränkt die Übersicht auf Kontostatus und Werte je Site."
+      },
+      "2.4.0": {
+        "en": "Adds a central account overview with aggregated power values, device counters and HTML dashboard.",
+        "de": "Ergänzt eine zentrale Kontoübersicht mit summierten Leistungswerten, Gerätezählern und HTML-Dashboard."
+      },
+      "2.3.2": {
+        "en": "Automatically removes obsolete per-site devices.all object trees during migration.",
+        "de": "Entfernt veraltete devices.all-Objektbäume je Site bei der Migration automatisch."
+      },
+      "2.3.1": {
+        "en": "Fixes the incomplete 2.3.0 package and correctly adds grouped devices, HTML diagnosis and global counters.",
+        "de": "Korrigiert das unvollständige Paket 2.3.0 und ergänzt gruppierte Geräte, HTML-Diagnose und Gesamtzähler vollständig."
+      },
+      "2.2.0": {
+        "en": "Adds a complete per-site device inventory, online/offline counters and a compact site diagnosis.",
+        "de": "Ergänzt eine vollständige Geräteübersicht je Site, Online-/Offline-Zähler und eine kompakte Site-Diagnose."
+      },
+      "2.1.1": {
+        "en": "Uses stable anonymized 8-character site IDs for multi-site object paths and adds primary/device-count metadata.",
+        "de": "Verwendet stabile anonymisierte 8-stellige Site-IDs für Mehr-Site-Objektpfade und ergänzt Haupt-Site sowie Geräteanzahl."
+      },
+      "2.1.0": {
+        "en": "Adds multi-site support with separate object trees and persistent daily energy integration for every Anker site.",
+        "de": "Ergänzt Mehr-Site-Unterstützung mit separaten Objektbäumen und persistenter Tagesenergieintegration für jede Anker-Site."
+      },
+      "2.0.4": {
+        "en": "Adds adapter logo and completes npm/ioBroker metadata for correct display.",
+        "de": "Fügt das Adapterlogo hinzu und vervollständigt die npm-/ioBroker-Metadaten für eine korrekte Anzeige."
+      },
+      "2.0.3": {
+        "en": "Fixes the Python 3.12/3.13 detection command used during automatic setup.",
+        "de": "Behebt den Prüfcode zur automatischen Erkennung von Python 3.12/3.13."
+      },
+      "2.0.2": {
+        "en": "Automatically detects Python 3.12/3.13, including /usr/local/bin, and rejects unsupported Python 3.11.",
+        "de": "Erkennt Python 3.12/3.13 einschließlich /usr/local/bin automatisch und lehnt das nicht unterstützte Python 3.11 ab."
+      },
+      "2.0.1": {
+        "en": "Publication-ready package with CI, release workflow, npm metadata and contribution documentation.",
+        "de": "Veröffentlichungsfertiges Paket mit CI, Release-Workflow, npm-Metadaten und Beitragsdokumentation."
+      },
+      "2.0.0": {
+        "en": "Professionalized architecture, diagnostics, tests and stable compatibility with existing states.",
+        "de": "Professionalisierte Architektur, Diagnose, Tests und stabile Kompatibilität mit bestehenden Datenpunkten."
+      }
+    },
+    "title": "Anker SOLIX Professional",
+    "icon": "solix4.png",
+    "extIcon": "https://raw.githubusercontent.com/michihorn64/ioBroker.solix4/main/admin/solix4.png",
+    "type": "energy",
+    "tier": 2,
+    "keywords": [
+      "anker",
+      "solix",
+      "solarbank",
+      "energy",
+      "mqtt",
+      "solar",
+      "battery"
+    ]
+  },
+  "native": {
+    "username": "",
+    "password": "",
+    "country": "DE",
+    "siteId": "",
+    "pollInterval": 600,
+    "detailsInterval": 3600,
+    "timeout": 180,
+    "autoSetup": true,
+    "debugRaw": false,
+    "energyFallback": false,
+    "energyFallbackInterval": 21600,
+    "enableMqtt": true,
+    "mqttDuration": 20
+  },
+  "objects": [],
+  "instanceObjects": []
+}
