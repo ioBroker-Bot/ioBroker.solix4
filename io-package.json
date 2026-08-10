@@ -224,6 +224,11 @@
       "mqtt",
       "solar",
       "battery"
+    ],
+    "globalDependencies": [
+      {
+        "admin": ">=7.8.23"
+      }
     ]
   },
   "native": {
