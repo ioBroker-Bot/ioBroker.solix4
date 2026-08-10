@@ -20,7 +20,6 @@
     "compact": true,
     "connectionType": "cloud",
     "dataSource": "poll",
-    "materialize": true,
     "adminUI": {
       "config": "json"
     },
@@ -224,6 +223,11 @@
       "mqtt",
       "solar",
       "battery"
+    ],
+    "dependencies": [
+      {
+        "js-controller": ">=6.0.11"
+      }
     ]
   },
   "native": {

@@ -344,3 +344,9 @@ MIT – siehe [LICENSE](LICENSE).
 ## Danksagung
 
 Der Adapter verwendet die Open-Source-Bibliothek `anker-solix-api` für den Zugriff auf Anker-SOLIX-Daten. Vielen Dank an deren Entwickler und Mitwirkende.
+
+## Changelog
+
+### **WORK IN PROGRESS**
+- (ioBroker-Bot) Adapter requires js-controller >= 6.0.11 now.
+
