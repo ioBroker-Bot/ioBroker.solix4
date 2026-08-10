@@ -211,7 +211,6 @@
         "de": "Professionalisierte Architektur, Diagnose, Tests und stabile Kompatibilität mit bestehenden Datenpunkten."
       }
     },
-    "title": "Anker SOLIX Professional",
     "icon": "solix4.png",
     "extIcon": "https://raw.githubusercontent.com/michihorn64/ioBroker.solix4/main/admin/solix4.png",
     "type": "energy",
