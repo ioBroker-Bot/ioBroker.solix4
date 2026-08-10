@@ -20,7 +20,7 @@
     "prepublishOnly": "npm test && npm run pack:check"
   },
   "keywords": [
-    "iobroker",
+    "ioBroker",
     "anker",
     "solix",
     "solarbank",
