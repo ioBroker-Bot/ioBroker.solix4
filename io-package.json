@@ -13,7 +13,10 @@
     "authors": [
       "Michael Horn <michaelhorn64@gmail.com>"
     ],
-    "license": "MIT",
+    "licenseInformation": {
+      "type": "free",
+      "license": "MIT"
+    },
     "platform": "Javascript/Node.js",
     "mode": "daemon",
     "enabled": true,
