@@ -344,3 +344,5 @@ MIT – siehe [LICENSE](LICENSE).
 ## Danksagung
 
 Der Adapter verwendet die Open-Source-Bibliothek `anker-solix-api` für den Zugriff auf Anker-SOLIX-Daten. Vielen Dank an deren Entwickler und Mitwirkende.
+
+[Older changelogs can be found there](CHANGELOG_OLD.md)
